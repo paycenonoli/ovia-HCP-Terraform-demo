@@ -7,5 +7,5 @@ variable "vpc_cidr" {
 variable "subnet_cidr" {
   description = "CIDR block for development subnet"
   type        = string
-  default     = "172.16.1.0/24"
+  default     = "172.16.2.0/24"
 }
