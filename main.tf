@@ -16,7 +16,7 @@ resource "aws_vpc" "development" {
   enable_dns_support   = true
 
   tags = {
-    Name        = "development-vpc"
+    Name        = "dev-vpc"
     Environment = "dev"
     Region      = data.aws_region.current.region
     Account     = data.aws_caller_identity.current.account_id
@@ -31,8 +31,8 @@ resource "aws_subnet" "development" {
   availability_zone = data.aws_availability_zones.available.names[0]
 
   tags = {
-    Name        = "development-subnet"
-    Environment = "development"
+    Name        = "dev-subnet"
+    Environment = "dev"
     AZInfo      = "${data.aws_region.current.region}-${data.aws_availability_zones.available.names[0]}"
   }
 }
